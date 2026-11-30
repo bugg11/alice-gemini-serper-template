@@ -66,10 +66,7 @@ async function searchYandex(query, timeoutMs) {
         method: "POST",
         headers: { Authorization: `Api-Key ${key}`, "Content-Type": "application/json" },
         body: JSON.stringify({
-          query: { searchType: "SEARCH_TYPE_RU", queryText: query, familyMode: "FAMILY_MODE_STRICT", page: "0" },
-          groupSpec: { groupsOnPage: "5" },
-          region: "225",
-          l10n: "LOCALIZATION_RU",
+          query: { searchType: "SEARCH_TYPE_RU", queryText: query },
           folderId,
           responseFormat: "FORMAT_HTML"
         })
